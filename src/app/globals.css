@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/*
+  globals.css — Only Tailwind import lives here.
+  All design tokens, layout, and component styles are in styles.css.
+  Do NOT add body/color overrides here; they conflict with the dark-theme vars in styles.css.
+*/
